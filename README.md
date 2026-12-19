@@ -1,6 +1,6 @@
 # 🥕 Nectar Store
 
-**Nectar Store** is a grocery shopping mobile application built with **Flutter** and **Dart**. It provides a clean shopping experience for discovering grocery products, exploring categories, searching and filtering items, managing favourites, and reviewing a shopping cart.
+Flutter grocery shopping app — browsing, search, favourites, cart. Firebase Auth, Google Sign-In, Cloud Firestore. Final project of the NTI Flutter training.
 
 
 ## ✨ Features
